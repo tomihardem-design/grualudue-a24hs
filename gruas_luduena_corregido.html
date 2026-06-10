@@ -1,0 +1,696 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Grúas Ludueña</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"/>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Inter',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+    overflow-x:hidden;
+}
+
+body{
+    background:#0F0F0F;
+    color:#F5F5F5;
+    overflow-x:hidden;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+}
+
+/* HERO */
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    background:
+    linear-gradient(
+        rgba(0,0,0,.75),
+        rgba(0,0,0,.75)
+    ),
+    url('banner2.png');
+
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+}
+
+.hero-content{
+    text-align:center;
+}
+
+.hero h1{
+    font-size:4rem;
+    margin-bottom:20px;
+}
+
+.hero h2{
+    font-size:2rem;
+    margin-bottom:20px;
+}
+
+.hero span{
+    color:#D90429;
+}
+
+.hero p{
+    font-size:1.2rem;
+    color:#d1d1d1;
+    max-width:700px;
+    margin:auto;
+    line-height:1.7;
+}
+
+/* BOTON WHATSAPP */
+
+.btn-whatsapp{
+    display:inline-flex;
+    align-items:center;
+    gap:12px;
+
+    margin-top:35px;
+
+    padding:18px 35px;
+
+    background:#25D366;
+    color:white;
+
+    text-decoration:none;
+
+    border-radius:12px;
+
+    font-weight:700;
+
+    transition:.3s;
+}
+
+.btn-whatsapp:hover{
+    background:#1EBE5D;
+    transform:translateY(-4px);
+}
+
+.btn-whatsapp i{
+    font-size:1.4rem;
+}
+
+/* SECCIONES */
+
+.services{
+    padding:75px 0;
+}
+
+.section-title{
+    text-align:center;
+    font-size:2.5rem;
+    margin-bottom:60px;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:#1A1A1A;
+    border:1px solid #2B2B2B;
+    padding:30px;
+    border-radius:20px;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+    border-color:#D90429;
+}
+
+.card h3{
+    color:#D90429;
+    margin-bottom:15px;
+}
+
+.card p{
+    color:#d4d4d4;
+}
+
+/* POR QUE ELEGIRNOS */
+
+.why{
+    padding:25px 0;
+    background:#161616;
+}
+
+.features{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.feature{
+    background:#1E1E1E;
+    padding:25px;
+    border-radius:15px;
+    font-size:1.1rem;
+}
+
+/* REDES */
+
+.social{
+    padding:30px 0;
+    text-align:center;
+}
+
+.social-links{
+    padding-top: 20px;
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.social-links a{
+    display:flex;
+    align-items:center;
+    gap:10px;
+
+    color:white;
+    text-decoration:none;
+
+    padding:15px 25px;
+
+    background:#D90429;
+
+    border-radius:10px;
+
+    transition:.3s;
+}
+
+.social-links a:hover{
+    background:#7A0019;
+}
+
+.social-links i{
+    font-size:1.3rem;
+}
+
+/* FOOTER */
+
+footer{
+    background:#090909;
+    padding:30px;
+    text-align:center;
+    color:#999;
+}
+
+/* BOTON FLOTANTE */
+
+.whatsapp-float{
+    position:fixed;
+    right:25px;
+    bottom:25px;
+
+    background:#25D366;
+    color:white;
+
+    width:70px;
+    height:70px;
+
+    border-radius:50%;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    text-decoration:none;
+
+    font-size:34px;
+
+    box-shadow:0 0 25px rgba(37,211,102,.6);
+
+    z-index:999;
+    transition:.3s;
+}
+
+.whatsapp-float:hover{
+    transform:scale(1.1);
+}
+
+
+.hero-logo{
+    margin-bottom:20px;
+}
+
+.hero-logo img{
+    width:300px;
+    max-width:100%;
+    height:auto;
+    display:block;
+    margin:0 auto;
+}
+
+
+
+
+
+
+
+/* RESEÑAS */
+
+.reviews{
+    padding:100px 0;
+}
+
+.reviews-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:25px;
+}
+
+.review-card{
+    background:#1A1A1A;
+    border:1px solid #2B2B2B;
+    border-radius:20px;
+    padding:30px;
+    transition:.3s;
+}
+
+.review-card:hover{
+    transform:translateY(-8px);
+    border-color:#D90429;
+}
+
+.stars{
+    font-size:1.2rem;
+    margin-bottom:15px;
+}
+
+.review-card p{
+    color:#d4d4d4;
+    line-height:1.7;
+    margin-bottom:20px;
+    font-style:italic;
+}
+
+.review-card span{
+    color:#F5F5F5;
+    font-weight:600;
+}
+
+.review-header{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    margin-bottom:15px;
+}
+
+.review-google{
+    color:#999;
+    font-size:.9rem;
+}
+
+.btn-call{
+    display:inline-flex;
+    align-items:center;
+    gap:12px;
+
+    margin-top:35px;
+
+    padding:18px 35px;
+
+    background:#D90429;
+    color:white;
+
+    text-decoration:none;
+
+    border-radius:12px;
+
+    font-weight:700;
+
+    transition:.3s;
+}
+
+.btn-call:hover{
+    background:#7A0019;
+    transform:translateY(-4px);
+}
+
+.btn-call i{
+    font-size:1.4rem;
+}
+
+
+
+.reviews-gallery{
+    margin-top:40px;
+
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:25px;
+}
+
+.reviews-gallery img{
+    width:100%;
+    height:320px;
+
+    object-fit:cover;
+
+    border-radius:20px;
+    border:1px solid #2B2B2B;
+
+    transition:.3s;
+}
+
+.reviews-gallery img:hover{
+    transform:translateY(-8px);
+    border-color:#D90429;
+}
+
+
+
+
+
+.services-description{
+    padding-bottom:30px;
+    padding-left:30px;
+}
+
+/* MAPA */
+
+.map-container{
+    width:100%;
+}
+
+.map-container iframe{
+    width:100%;
+    max-width:100%;
+    display:block;
+    border-radius:20px;
+}
+
+.btn-whatsapp,
+.btn-call{
+    max-width:100%;
+    text-align:center;
+}
+
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+    .hero{
+        background-attachment:scroll;
+    }
+
+    .hero h1{
+        font-size:2.8rem;
+    }
+
+    .hero h2{
+        font-size:2rem;
+    }
+
+    .hero p{
+        font-size:1rem;
+    }
+
+    .section-title{
+        font-size:2rem;
+    }
+
+    .btn-whatsapp,
+    .btn-call{
+        display:flex;
+        justify-content:center;
+        width:100%;
+    }
+
+    .services-description{
+        padding-left:0;
+    }
+
+    .reviews-gallery{
+        grid-template-columns:1fr;
+    }
+
+    .reviews-gallery img{
+        height:250px;
+    }
+
+}
+
+
+
+</style>
+</head>
+<body>
+
+<section class="hero">
+
+    <div class="container hero-content">
+
+
+        <div class="hero-logo">
+            <img src="logo_sin_fondo2.png" alt="Grúas Ludueña">
+        </div>
+
+
+        <h1>
+            GRÚAS LUDUEÑA
+        </h1>
+        <h2>
+            Servicio de <span>Grúas 24/7</span> en toda la Provincia de Córdoba
+        </h2>
+
+        <p>
+            Traslado de vehículos, asistencia en ruta,
+            auxilio mecánico y cobertura permanente.
+            Atención rápida, profesional y segura.
+        </p>
+
+        <a href="https://wa.me/5493513754754?text=Hola,%20necesito%20una%20grúa" class="btn-whatsapp" target="_blank" rel="noopener noreferrer">
+            <i class="fa-brands fa-whatsapp"></i>
+            Solicitar Grúa por WhatsApp
+        </a>
+
+
+        <a href="tel:+5493513754754" class="btn-call">
+            <i class="fa-solid fa-phone"></i>
+            Solicitar Grúa Ahora
+        </a>
+
+
+
+    </div>
+
+</section>
+
+<section class="services">
+
+    <div class="container">
+
+        <h2 class="section-title" style="margin-bottom: 25px !important">
+            Nuestros Servicios
+        </h2>
+
+        <p class="services-description">
+            Ofrecemos servicio de grúas, remolque y auxilio mecánico 24 horas en Córdoba Capital y las 427 localidades de la Provincia de Córdoba, Argentina.
+        </p>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>🚛 Traslado de Autos</h3>
+                <p>
+                    Transporte seguro de vehículos particulares.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>🔧 Auxilio Mecánico</h3>
+                <p>
+                    Asistencia rápida ante inconvenientes.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>🕒 Cobertura 24 Horas</h3>
+                <p>
+                    Disponibles los 365 días del año.
+                </p>
+            </div>
+
+
+            <div class="card">
+                <h3>📍 Reintegro de seguro</h3>
+                <p>
+                    Servicio apto para reintegro por compañías de seguro.
+                </p>
+            </div>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+
+<section class="why">
+
+    <div class="container">
+
+        <section class="reviews">
+
+            <div class="container">
+
+                <h2 class="section-title">
+                    Lo que dicen nuestros clientes
+                </h2>
+
+                <div class="reviews-grid">
+                    <div class="review-card">
+
+                        <div class="review-header">
+                            <div class="stars">⭐⭐⭐⭐⭐</div>
+                            <div class="review-google">Google</div>
+                        </div>
+
+                        <p>
+                            "Excelente servicio, rápido y no se van con los precios, recomendado!"
+                        </p>
+
+                        <span>Luciano Dorregaray</span>
+
+                    </div>
+
+                    <div class="review-card">
+
+                        <div class="review-header">
+                            <div class="stars">⭐⭐⭐⭐⭐</div>
+                            <div class="review-google">Google</div>
+                        </div>
+
+                        <p>
+                            "Servicio de 10! super recomendado, llegan rapidisimo y super cordiales"
+                        </p>
+
+                        <span>Germán Sysiuk</span>
+
+                    </div>
+
+                    <div class="review-card">
+
+                        <div class="review-header">
+                            <div class="stars">⭐⭐⭐⭐⭐</div>
+                            <div class="review-google">Google</div>
+                        </div>
+
+                        <p>
+                            "Excelente Atención, muy buen servicio y sobretodo rápido, Los recomiendo!!"
+                        </p>
+
+                        <span>Valentín Fernandez</span>
+
+                    </div>
+                </div>
+
+
+                <div class="reviews-gallery">
+                    <img src="./grua2.JPG" alt="Servicio de grúa">
+                    <img src="./grua3.png" alt="Auxilio mecánico">
+                </div>
+
+
+            </div>
+
+        </section>
+
+    </div>
+
+</section>
+
+
+
+
+<section class="social">
+
+    <div class="container">
+
+
+
+        <section class="location">
+
+            <div class="container">
+
+                <h2 class="section-title">
+                    Nuestra Ubicación
+                </h2>
+
+                <div class="map-container">
+
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3404.332311570981!2d-64.24573660000001!3d-31.432517199999996!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9432a2051dac2fef%3A0x5d0c6806d978a1f9!2sAv.%20Fuerza%20A%C3%A9rea%20Argentina%2C%20C%C3%B3rdoba!5e0!3m2!1ses-419!2sar!4v1781113362819!5m2!1ses-419!2sar" 
+                        width="450" 
+                        height="450" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <div class="social-links">
+            <a
+                href="https://www.instagram.com/auxilioszonasur"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                <i class="fa-brands fa-instagram"></i>
+                Instagram
+            </a>
+        </div>
+
+    </div>
+
+</section>
+
+<footer>
+    Grúas Ludueña - Provincia de Córdoba, Argentina.
+</footer>
+
+<!-- <a href="https://wa.me/5493513754754?text=Hola,%20necesito%20una%20grúa" class="whatsapp-float">
+    <i class="fa-brands fa-whatsapp"></i>
+</a> -->
+
+</body>
+</html>
